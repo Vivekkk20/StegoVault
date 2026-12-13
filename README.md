@@ -197,7 +197,8 @@ Full documentation is available in multiple formats:
 
 ## Author & Project Information
 
-- **Author:** Vivek Rathod
+- **Author:** [Vivek Rathod](https://vivekrathod-portfolio.vercel.app/)
+- **Case Study:** [StegoVault on Official Portfolio](https://vivekrathod-portfolio.vercel.app/projects/stegovault)
 - **Project Name:** StegoVault
 - **Repository:** [https://github.com/Vivekkk20/StegoVault](https://github.com/Vivekkk20/StegoVault)
 - **License:** MIT Open Source License
